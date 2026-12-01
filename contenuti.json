@@ -1,62 +1,62 @@
 {
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "notizie": {
     "italia": {
-      "title": "Davis, quarta vittoria consecutiva per l’Italia",
-      "description": "L’Italia ha conquistato il 29 novembre a Bologna la quarta Coppa Davis consecutiva, superando la Spagna per 2–1. Decisivo il doppio: Lorenzo Musetti e Andrea Vavassori hanno battuto Carlos Alcaraz e Marcel Granollers 6–2, 7–5. Nei singolari Musetti aveva sconfitto Rafa Jodar, mentre Flavio Cobolli aveva ceduto ad Alcaraz. È il quinto trofeo nella storia della nazionale.",
-      "source": "RTL 102.5",
-      "url": "https://www.rtl.it/notizie/sport/per-la-quarta-volta-di-fila-l-italia-vince-la-coppa-davis-spagna-battuta-2-1-in-finale/",
-      "published_at": "2026-11-29",
+      "title": "Fiducia, consumatori in ripresa e imprese in calo",
+      "description": "Secondo i dati Istat pubblicati il 30 novembre, la fiducia dei consumatori italiani sale a novembre da 90,3 a 91,3, mentre quella delle imprese scende da 96,5 a 93,9. Le famiglie esprimono aspettative migliori sull’economia e sulla disoccupazione. Fra le aziende il peggioramento coinvolge tutti i settori rilevati, con flessioni più marcate nei servizi di mercato e nelle costruzioni.",
+      "source": "Istat",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/",
+      "published_at": "2026-11-30",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "Spagna, i popolari vincono e guardano a Vox",
-      "description": "Il Partito popolare di Alberto Núñez Feijóo ha vinto le elezioni spagnole del 29 novembre. La crescita dell’estrema destra di Vox consente ai due partiti di superare insieme la maggioranza assoluta in Parlamento, aprendo la strada a un cambio di governo dopo otto anni di guida socialista. Resta da definire l’accordo politico e l’eventuale ingresso di Vox nell’esecutivo.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
-      "published_at": "2026-11-29",
+      "title": "Kim in viaggio verso la Cina per una visita di Stato",
+      "description": "Kim Jong Un è partito da Pyongyang in treno la sera del 30 novembre per una visita di Stato in Cina, riferisce l’agenzia nordcoreana KCNA, citata da Reuters. Lo accompagnano la ministra degli Esteri Choe Son Hui e altri dirigenti. Secondo gli analisti, il viaggio punta a rafforzare la fiducia strategica fra i due Paesi e la cooperazione economica.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+      "published_at": "2026-11-30",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Prevenzione HIV, partono i farmaci generici",
-      "description": "Il 26 novembre Hetero ha annunciato l’avvio delle spedizioni in Africa di lenacapavir generico, farmaco iniettabile per prevenire l’HIV. L’azienda prevede una prima fornitura di 300mila flaconi per Zambia, Uganda e Zimbabwe: un passo verso un accesso più ampio.",
-      "source": "Hetero",
-      "url": "https://hetero.com/2026-news3",
-      "published_at": "2026-11-26",
+      "title": "Morbillo, decessi al minimo storico mondiale",
+      "description": "Il 27 novembre l’OMS ha annunciato che nel 2025 i decessi mondiali per morbillo sono scesi a circa 72mila, il 91% in meno rispetto al 2000. Un progresso legato ai vaccini, ancora minacciato da coperture insufficienti e diseguali.",
+      "source": "Organizzazione mondiale della sanità",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "published_at": "2026-11-27",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "MacerataCentro, dibattito sul nuovo portale",
-      "description": "Il 29 novembre a Macerata è nato un confronto sul portale MacerataCentro, che promuove otto attività del centro storico. I consiglieri d’opposizione Cicarè e Ricotta criticano il coinvolgimento limitato e la presenza del negozio dell’assessore Romano fra gli aderenti.",
-      "source": "Il Resto del Carlino",
-      "url": "https://www.ilrestodelcarlino.it/macerata/cronaca/solo-otto-negozi-coinvolti-la-bc717c16",
-      "published_at": "2026-11-29",
+      "title": "Piazza della Libertà, nuova disposizione dei parcheggi",
+      "description": "A Macerata sono iniziati il 30 novembre i lavori per ridisegnare i parcheggi di piazza della Libertà. La sperimentazione durerà sei mesi: stalli a pagamento a spina di pesce sul lato nord, utilizzabili anche dai residenti con permesso.",
+      "source": "Cronache Maceratesi",
+      "url": "https://www.cronachemaceratesi.it/2026/11/30/riordino-dei-parcheggi-in-piazza-sono-partiti-i-lavori/2131907/",
+      "published_at": "2026-11-30",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "TorinoFilmLab premia il cinema internazionale",
-      "description": "Il 29 novembre si è concluso il mercato di coproduzione del TorinoFilmLab: 350 professionisti internazionali hanno partecipato a circa 900 incontri. Assegnati 18 premi per 214.500 euro a progetti di film e serie. Fra i vincitori, i portoghesi Daniel Soares e Catarina Vasconcelos.",
+      "title": "L’archivio Soldati alla Cineteca di Bologna",
+      "description": "Il 30 novembre ANSA ha riferito dell’arrivo dell’archivio Mario Soldati alla Cineteca di Bologna, annunciato dalla famiglia il 27. Comprende oltre 200 buste di manoscritti, carteggi e materiali cinematografici, oltre a circa diecimila libri. Un primo nucleo di 900 volumi, già catalogati, sarà presto consultabile.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/torinofilmlab-assegnati-214.500-euro-a-film-e-serie-tv-900-incontri-in-tre-giorni_f5694bad-24ff-416d-b3c8-4910c25a9e20.html",
-      "published_at": "2026-11-29",
-      "ambito": "internazionale"
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/30/larchivio-del-regista-e-scrittore-mario-soldati-approda-alla-cineteca-di-bologna_5c05fac2-6b8d-4871-95c6-1b0994af9bb5.html",
+      "published_at": "2026-11-30",
+      "ambito": "nazionale"
     }
   },
   "meteo": {
-    "data": "2026-11-30",
+    "data": "2026-12-01",
     "localita": "Macerata",
-    "condizioni": "Nuvole basse al mattino, schiarite e nuova nuvolosità pomeridiana; asciutto.",
-    "min_c": 4.8,
-    "max_c": 7,
+    "condizioni": "Nuvoloso al mattino, schiarite nel pomeriggio più ampie verso sera.",
+    "min_c": 3.6,
+    "max_c": 6.5,
     "source": "AMAP – Agrometeo Regione Marche",
-    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/72"
+    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/24"
   },
   "libro": {
-    "titolo": "La chiave a stella",
-    "autore": "Primo Levi",
-    "consiglio": "Segui Faussone nei suoi cantieri intorno al mondo: Levi trasforma competenza, fatica e imprevisti in racconti vivaci, mostrando quanta immaginazione possa abitare un lavoro fatto bene.",
-    "source": "Biblioteca nazionale Braidense",
-    "url": "https://opac.bibliotecabraidense.org/opac_braidense/opaclib?db=solr_braidense&do_cmd=search_show_cmd&fname=none&format=unimarc&from=35&nentries=1&refine=58%21%3A%21torino%21%3A%21torino%21%3A%21Luogo+di+pubblicazione%404018%21%3A%21einaudi%21%3A%21einaudi%21%3A%21Editore&resultForward=opac%2Fbraidense%2Ffull_simili.jsp&rpnlabel=Ultimi+arrivi&rpnquery=%40attrset+bib-1++%40and+%40attr+2%3D4++%40attr+4%3D4+%40attr+1%3D90038+%2220240617+%22+%40attr+1%3D31+%40attr+2%3D4+%40attr+4%3D4+%222020%22&searchForm=opac%2Fbraidense%2Ferror.jsp&select_db=solr_braidense&simili_id=BMT0055081&sortlabel=Data_discendente&sortquery=+DESC++BY+%40attrset+bib-1++%40attr+1%3D31++BY+%40attrset+bib-1++%40attr+1%3D3086++BY+%40attrset+bib-1++%40attr+1%3D6003&totalResult=630"
+    "titolo": "84, Charing Cross Road",
+    "autore": "Helene Hanff",
+    "consiglio": "Un carteggio fra New York e una libreria londinese diventa amicizia: leggilo per l’ironia delle richieste, la cura delle risposte e l’intimità che può nascere dai libri.",
+    "source": "Penguin Random House",
+    "url": "https://www.penguinrandomhouse.com/books/321683/84-charing-cross-road-by-helene-hanff/9780140143508/"
   },
   "libri_proposti": [
     {
@@ -238,13 +238,18 @@
       "titolo": "La chiave a stella",
       "autore": "Primo Levi",
       "data": "2026-11-30"
+    },
+    {
+      "titolo": "84, Charing Cross Road",
+      "autore": "Helene Hanff",
+      "data": "2026-12-01"
     }
   ],
   "viaggio": {
-    "meta": "Cividale del Friuli, Italia",
-    "consiglio": "Scopri gli stucchi del Tempietto Longobardo e prosegui al Museo Archeologico Nazionale: due tappe per avvicinarti al Medioevo attraverso decorazioni, oggetti e tracce di vita quotidiana.",
-    "source": "PromoTurismoFVG",
-    "url": "https://www.turismofvg.it/it/cividale-del-friuli"
+    "meta": "York, Inghilterra",
+    "consiglio": "Passeggia lungo Shambles, fra edifici sporgenti e botteghe, poi raggiungi York Minster: un percorso per osservare come le strade medievali dialogano ancora con la città di oggi.",
+    "source": "Visit York",
+    "url": "https://visityork.org/itineraries/christmas-in-york-festive-adventures-in-york"
   },
   "viaggi_proposti": [
     {
@@ -390,14 +395,18 @@
     {
       "meta": "Cividale del Friuli, Italia",
       "data": "2026-11-30"
+    },
+    {
+      "meta": "York, Inghilterra",
+      "data": "2026-12-01"
     }
   ],
   "aforisma": {
-    "testo": "Non permettere alla lingua di oltrepassare il pensiero.",
-    "autore": "Anton Čechov",
-    "opera": "Racconti variopinti",
+    "testo": "La fantasia è un posto dove ci piove dentro.",
+    "autore": "Italo Calvino",
+    "opera": "Lezioni americane, Visibilità",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Anton_%C4%8Cechov#Citazioni_di_Anton_%C4%8Cechov"
+    "url": "https://it.wikiquote.org/wiki/Italo_Calvino#Lezioni_americane"
   },
   "aforismi_proposti": [
     {
@@ -579,17 +588,22 @@
       "testo": "Non permettere alla lingua di oltrepassare il pensiero.",
       "autore": "Anton Čechov",
       "data": "2026-11-30"
+    },
+    {
+      "testo": "La fantasia è un posto dove ci piove dentro.",
+      "autore": "Italo Calvino",
+      "data": "2026-12-01"
     }
   ],
   "taccuino": {
-    "pensiero": "Prova a chiedere aiuto per una cosa che rimandi: quale capacità di un’altra persona potresti scoprire facendo spazio alla collaborazione?"
+    "pensiero": "Da dove arriva l’acqua del tuo rubinetto? Segui il suo percorso su una mappa: potresti scoprire un paesaggio che ti accompagna ogni giorno."
   },
   "poesia": {
-    "titolo": "Speranze e Memorie",
+    "titolo": "Mare",
     "autore": "Giovanni Pascoli",
-    "testo": "Paranzelle in alto mare\nbianche bianche,\nio vedeva palpitare\ncome stanche:\no speranze, ale di sogni\nper il mare!\n\nVolgo gli occhi; e credo in cielo\nrivedere\nparanzelle sotto un velo,\nnere nere:\no memorie, ombre di sogni\nper il cielo!",
+    "testo": "M’affaccio alla finestra, e vedo il mare:\nvanno le stelle, tremolano l’onde.\nVedo stelle passare, onde passare;\nun guizzo chiama, un palpito risponde.\nEcco, sospira l’acqua, alita il vento:\nsul mare è apparso un bel ponte d’argento.\nPonte gettato sui laghi sereni,\nper chi dunque sei fatto e dove meni?",
     "source": "Wikisource",
-    "url": "https://it.wikisource.org/wiki/Myricae/Dall%27alba_al_tramonto/Speranze_e_Memorie"
+    "url": "https://it.wikisource.org/wiki/Myricae/Dolcezze/Mare"
   },
   "poesie_proposte": [
     {
@@ -671,6 +685,11 @@
       "titolo": "Speranze e Memorie",
       "autore": "Giovanni Pascoli",
       "data": "2026-11-29"
+    },
+    {
+      "titolo": "Mare",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-01"
     }
   ],
   "vignette_proposte": [
@@ -932,6 +951,10 @@
     {
       "pensiero": "Prova a chiedere aiuto per una cosa che rimandi: quale capacità di un’altra persona potresti scoprire facendo spazio alla collaborazione?",
       "data": "2026-11-30"
+    },
+    {
+      "pensiero": "Da dove arriva l’acqua del tuo rubinetto? Segui il suo percorso su una mappa: potresti scoprire un paesaggio che ti accompagna ogni giorno.",
+      "data": "2026-12-01"
     }
   ]
 }
