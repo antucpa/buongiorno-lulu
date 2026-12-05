@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "notizie": {
     "italia": {
-      "title": "Manovra, iniziati i voti in commissione",
-      "description": "Il 3 dicembre sono iniziate alla Camera le votazioni sulla manovra in commissione Bilancio. Il calendario prevede una ripresa dei lavori dopo il ponte dell’Immacolata e l’arrivo in Aula il 18 dicembre. L’obiettivo è ottenere il primo via libera prima di Natale, lasciando al Senato il voto definitivo entro fine anno per evitare l’esercizio provvisorio. Le scadenze restano programmate.",
+      "title": "Ponte dell’Immacolata, 13,4 milioni in viaggio",
+      "description": "Secondo le stime di Federturismo diffuse il 4 dicembre, saranno 13,4 milioni gli italiani in viaggio durante il ponte dell’Immacolata: 11,4 milioni resteranno nel Paese e due milioni sceglieranno l’estero. La spesa prevista raggiunge 9,6 miliardi di euro, mentre il soggiorno medio sale a 4,5 giorni. Città d’arte e visite culturali guadagnano preferenze, dopo due trimestri di calo degli arrivi.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/manovra-al-voto-i-prossimi-appuntamenti_b666279c-ec11-4b67-a690-245ca6891401.html",
-      "published_at": "2026-12-03",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/per-ponte-8-dicembre-134-milioni-di-italiani-in-viaggio-si-allungano-i-soggiorni_7a5f2ad2-1e70-4fee-98a8-29c301ff6d86.html",
+      "published_at": "2026-12-04",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "El Niño, rischi climatici anche nel 2027",
-      "description": "L’Organizzazione meteorologica mondiale ha avvertito il 3 dicembre che l’attuale El Niño potrebbe persistere ben dentro il 2027, prolungando il rischio di caldo estremo, siccità e alluvioni. Secondo l’organizzazione è il più intenso dall’inizio delle registrazioni nel 1950. Le previsioni richiedono preparazione anticipata: gli effetti variano tra regioni e possono aggravare l’insicurezza alimentare, senza rendere inevitabile ogni singolo evento estremo.",
+      "title": "Il Pakistan propone colloqui tra Iran e Stati Uniti",
+      "description": "Il primo ministro pakistano Shehbaz Sharif ha offerto il 4 dicembre la propria mediazione tra Iran e Stati Uniti, invitando entrambi a tenere colloqui a Islamabad per ridurre le tensioni. Secondo una nota del suo ufficio riportata da Reuters, il Pakistan sostiene il dialogo e la diplomazia nella soluzione delle controversie. L’annuncio riguarda un invito, non un negoziato già concordato.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/",
-      "published_at": "2026-12-03",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistan-pm-offers-host-iran-us-talks-islamabad-2026-12-04/",
+      "published_at": "2026-12-04",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Namibia, traguardo contro il tracoma",
-      "description": "Il 2 dicembre l’OMS ha riconosciuto alla Namibia l’eliminazione del tracoma come problema di salute pubblica. Il risultato contrasta una causa infettiva di cecità; non significa eradicazione. Continueranno sorveglianza, assistenza oculistica e interventi sui casi ancora presenti.",
-      "source": "Organizzazione mondiale della sanità",
-      "url": "https://www.who.int/singapore/news/detail-global/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-      "published_at": "2026-12-02",
+      "title": "Balenottera boreale, la protezione dà risultati",
+      "description": "Il 3 dicembre l’IUCN ha migliorato la classificazione della balenottera boreale da «in pericolo» a «vulnerabile». Le popolazioni mostrano segnali di ripresa dopo i divieti internazionali di caccia. Restano però minacce come collisioni con navi, reti e plastica.",
+      "source": "IUCN",
+      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+      "published_at": "2026-12-03",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "Autobus, oggi possibili disagi a Macerata",
-      "description": "APM ha annunciato il 3 dicembre possibili modifiche e interruzioni degli autobus urbani di Macerata per lo sciopero USB di oggi. Le fasce interessate sono dalle 8.30 alle 16.59 e dalle 20 fino al termine del servizio.",
-      "source": "Cronache Maceratesi",
-      "url": "https://www.cronachemaceratesi.it/2026/12/03/sciopero-usb-probabili-modifiche-al-trasporto-urbano/2133167/",
+      "title": "Riaperto il campetto di via Cioci",
+      "description": "Il 3 dicembre Macerata ha riaperto il campetto di via Jacopo Robusti, noto come campetto di via Cioci. L’intervento comunale, da circa 70mila euro, ha rinnovato erba sintetica, accesso e illuminazione, restituendo lo spazio alla libera fruizione dei cittadini.",
+      "source": "Comune di Macerata",
+      "url": "https://www.comune.macerata.it/novita/il-campetto-di-via-cioci-torna-a-disposizione-della-citta/",
       "published_at": "2026-12-03",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "AFI sceglie cinema e serie del 2026",
-      "description": "Il 3 dicembre l’American Film Institute ha annunciato le sue selezioni annuali: tra i dieci film figurano The Odyssey, Obsession e Wild Horse Nine. Per la televisione compaiono East of Eden e The Pitt. Il riconoscimento celebra opere dell’anno e non costituisce una candidatura agli Oscar.",
-      "source": "The Playlist",
-      "url": "https://theplaylist.net/the-odyssey-obsession-wild-horse-nine-east-of-eden-make-afis-top-10-lists-of-2026-20261203/",
-      "published_at": "2026-12-03",
+      "title": "A Stallone il premio DeMille 2027",
+      "description": "I Golden Globes hanno annunciato il 4 dicembre che Sylvester Stallone riceverà il premio onorario Cecil B. DeMille 2027. Il riconoscimento celebra una carriera da attore, sceneggiatore, regista e produttore, segnata da Rocky e Rambo. La consegna avverrà nello speciale televisivo Golden Eve, con data ancora da comunicare.",
+      "source": "Golden Globes",
+      "url": "https://goldenglobes.com/articles/golden-globes-to-honor-sylvester-stallone-with-the-2027-cecil-b-demille-award/",
+      "published_at": "2026-12-04",
       "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-04",
+    "data": "2026-12-05",
     "localita": "Macerata",
-    "condizioni": "Sereno o velature sottili in quota. Precipitazioni assenti; brinate al mattino.",
-    "min_c": -1.2,
-    "max_c": 10.4,
+    "condizioni": "Sereno con poche nubi di passaggio; possibili brinate al mattino.",
+    "min_c": 1.9,
+    "max_c": 10.1,
     "source": "AMAP – Agrometeo Regione Marche",
-    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/48"
+    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/24"
   },
   "libro": {
-    "titolo": "Il giardino dei Finzi-Contini",
-    "autore": "Giorgio Bassani",
-    "consiglio": "Un romanzo per osservare come la memoria trasformi amicizie e desideri, mentre la storia entra nelle vite private. Bassani restituisce con delicatezza un mondo fragile e complesso.",
-    "source": "Feltrinelli",
-    "url": "https://www.feltrinellieditore.it/opera/il-giardino-dei-finzi-contini/"
+    "titolo": "Rebecca la prima moglie",
+    "autore": "Daphne du Maurier",
+    "consiglio": "Un mistero che cresce nelle stanze e nei silenzi: leggilo per scoprire quanto il confronto con un’immagine idealizzata possa incrinare la fiducia in sé e negli altri.",
+    "source": "Il Saggiatore",
+    "url": "https://www.ilsaggiatore.com/index.php/libro/rebecca-la-prima-moglie-2"
   },
   "libri_proposti": [
     {
@@ -258,13 +258,18 @@
       "titolo": "Il giardino dei Finzi-Contini",
       "autore": "Giorgio Bassani",
       "data": "2026-12-04"
+    },
+    {
+      "titolo": "Rebecca la prima moglie",
+      "autore": "Daphne du Maurier",
+      "data": "2026-12-05"
     }
   ],
   "viaggio": {
-    "meta": "Paestum, Campania – Italia",
-    "consiglio": "Passeggia tra i templi di Paestum, osservando proporzioni e colonne, poi entra nel museo archeologico: la Tomba del Tuffatore aggiunge alla monumentalità una sorprendente voce umana.",
-    "source": "Italia.it",
-    "url": "https://www.italia.it/it/campania/salerno/paestum"
+    "meta": "Copenaghen, Danimarca",
+    "consiglio": "Esplora Rosenborg tra ritratti, troni e gioielli della corona, poi passeggia nel Giardino del Re: due modi diversi per incontrare la storia nel cuore di Copenaghen.",
+    "source": "VisitCopenhagen",
+    "url": "https://www.visitcopenhagen.com/copenhagen/planning/rosenborg-castle-gdk410582"
   },
   "viaggi_proposti": [
     {
@@ -426,14 +431,18 @@
     {
       "meta": "Paestum, Campania – Italia",
       "data": "2026-12-04"
+    },
+    {
+      "meta": "Copenaghen, Danimarca",
+      "data": "2026-12-05"
     }
   ],
   "aforisma": {
-    "testo": "Esperienza è il nome che tutti danno ai loro errori.",
-    "autore": "Oscar Wilde",
-    "opera": "Il ventaglio di Lady Windermere",
+    "testo": "La coscienza dell'umanità è suprema su tutti i governi: essi devono esserne interpreti, o non sono legittimi.",
+    "autore": "Giuseppe Mazzini",
+    "opera": "A parole chiare risposta chiara, p. 39",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Oscar_Wilde#Il_ventaglio_di_Lady_Windermere"
+    "url": "https://it.wikiquote.org/wiki/Giuseppe_Mazzini#A_parole_chiare_risposta_chiara"
   },
   "aforismi_proposti": [
     {
@@ -635,17 +644,22 @@
       "testo": "Esperienza è il nome che tutti danno ai loro errori.",
       "autore": "Oscar Wilde",
       "data": "2026-12-04"
+    },
+    {
+      "testo": "La coscienza dell'umanità è suprema su tutti i governi: essi devono esserne interpreti, o non sono legittimi.",
+      "autore": "Giuseppe Mazzini",
+      "data": "2026-12-05"
     }
   ],
   "taccuino": {
-    "pensiero": "Scrivi un breve messaggio a una persona con cui hai perso i contatti: quale ricordo condiviso potrebbe riaprire il dialogo?"
+    "pensiero": "Osserva una ragnatela illuminata dalla rugiada: quali fili riesci a vedere soltanto quando una goccia li rende visibili?"
   },
   "poesia": {
-    "titolo": "Il nido",
+    "titolo": "In alto",
     "autore": "Giovanni Pascoli",
-    "testo": "Dal selvaggio rosaio scheletrito\npenzola un nido. Come, a primavera,\nne prorompeva empiendo la riviera\nil cinguettìo del garrulo convito!\n\nOr v’è sola una piuma, che all’invito\ndel vento esita, palpita leggiera;\nqual sogno antico in anima severa,\nfuggente sempre e non ancor fuggito:\n\ne già l’occhio dal cielo ora si toglie;\ndal cielo dove un ultimo concento\nsalì raggiando e dileguò nell’aria;\n\ne si figge alla terra, in cui le foglie\nputride stanno, mentre a onde il vento\npiange nella campagna solitaria.",
+    "testo": "Nel ciel dorato rotano i rondoni.\nAvessi al cor, come ali, così lena!\nPur l’amerei la negra terra infida,\n\nsol per la gioia di toccarla appena,\nfendendo al ciel non senza acute strida.\nOra quel cielo sembra che m’irrida,\nmentre vado così, grondon grondoni.",
     "source": "Wikisource – Myricae",
-    "url": "https://it.wikisource.org/wiki/Myricae/Tristezze/Il_nido"
+    "url": "https://it.wikisource.org/wiki/Myricae/Le_gioie_del_poeta/In_alto"
   },
   "poesie_proposte": [
     {
@@ -737,6 +751,11 @@
       "titolo": "Il nido",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-03"
+    },
+    {
+      "titolo": "In alto",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-05"
     }
   ],
   "vignette_proposte": [
@@ -1028,6 +1047,10 @@
     {
       "pensiero": "Scrivi un breve messaggio a una persona con cui hai perso i contatti: quale ricordo condiviso potrebbe riaprire il dialogo?",
       "data": "2026-12-04"
+    },
+    {
+      "pensiero": "Osserva una ragnatela illuminata dalla rugiada: quali fili riesci a vedere soltanto quando una goccia li rende visibili?",
+      "data": "2026-12-05"
     }
   ]
 }
