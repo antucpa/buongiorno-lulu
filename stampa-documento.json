@@ -1,6 +1,6 @@
 {
   "data": "2026-12-05",
-  "generata_alle": "2026-12-05T06:37:38.108658+01:00",
+  "generata_alle": "2026-12-05T14:17:23.326223+01:00",
   "risoluzione": 300,
   "tipo": "srgb_8",
   "documenti": {
@@ -8,7 +8,7 @@
       "file": "giornale.pdf",
       "formato": "application/pdf",
       "byte": 112626,
-      "sha256": "ea333ae6f937f1cb7f92143e3b6fbbd132b13311c48ec025a4557aafaf3644b4"
+      "sha256": "62a697d9070e261a814243d5652f031fb2fda8c596588ac9e326dbb4c04909c4"
     },
     "pwg": {
       "file": "giornale.pwg",
