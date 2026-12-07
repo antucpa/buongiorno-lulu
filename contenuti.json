@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "notizie": {
     "italia": {
-      "title": "Bollette, Meloni annuncia un intervento da 2,5 miliardi",
-      "description": "Il 5 dicembre, intervenendo ad Atreju, Giorgia Meloni ha annunciato che il governo sta preparando un intervento da circa 2,5 miliardi di euro per aiutare le famiglie a sostenere il costo dell’elettricità. La presidente del Consiglio ha indicato le prossime settimane come termine per la preparazione. Si tratta ancora di un annuncio: non sono stati precisati beneficiari, requisiti e modalità degli aiuti.",
+      "title": "Mattarella in Giordania per la protezione dei civili",
+      "description": "Il 6 dicembre Sergio Mattarella è arrivato in Giordania per la conferenza sul diritto internazionale umanitario «On Humanity in War», che riunisce oltre cento delegazioni. La partecipazione italiana richiama l’urgenza di proteggere i civili nei conflitti e il ruolo delle organizzazioni internazionali. Il confronto riguarda anche ospedali e infrastrutture: l’obiettivo dei promotori è rendere effettivi gli impegni già assunti dagli Stati.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html",
-      "published_at": "2026-12-05",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html",
+      "published_at": "2026-12-06",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "Intelligenza artificiale, il MI6 chiede dialogo con Pechino",
-      "description": "A Doha, il 5 dicembre, la direttrice del servizio segreto britannico MI6, Blaise Metreweli, ha chiesto collaborazione tra Occidente e Cina per mantenere il controllo umano sull’intelligenza artificiale. Propone linee dirette per le crisi, segnalazioni degli incidenti e verifiche dei sistemi prima del rilascio. Secondo Metreweli, questa tecnologia potrebbe facilitare attacchi alle infrastrutture e lo sviluppo di armi, aggravando le tensioni internazionali.",
+      "title": "Gambia, Barrow rieletto per un terzo mandato",
+      "description": "Adama Barrow ha ottenuto un terzo mandato alla presidenza del Gambia. I risultati annunciati dalla commissione elettorale il 6 dicembre gli assegnano circa il 39% dei voti, contro oltre il 34% di Ousainou Darboe. L’affluenza è stata del 68,8%. In campagna elettorale Barrow ha promesso nuovamente limiti costituzionali ai mandati; gli oppositori gli contestano di non averli introdotti durante i precedenti governi.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
-      "published_at": "2026-12-05",
+      "url": "https://www.reuters.com/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/",
+      "published_at": "2026-12-06",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "La foresta ricresce e gli hihi allevano più piccoli",
-      "description": "Il 3 dicembre l’Università di Sheffield ha illustrato uno studio sul ripristino forestale nell’isola neozelandese di Tiritiri Matangi. Dopo decenni di piantumazioni e rigenerazione naturale, le chiome più alte e fitte favoriscono schiuse e piccoli allevati dagli hihi, uccelli minacciati.",
-      "source": "Università di Sheffield",
-      "url": "https://sheffield.ac.uk/news/endangered-birds-thrive-nature-boosts-decades-long-new-zealand-reforestation-project",
-      "published_at": "2026-12-03",
+      "title": "Guyana, un traguardo per la salute dei neonati",
+      "description": "Il 1° dicembre l’OMS ha riconosciuto alla Guyana l’eliminazione della trasmissione materno-infantile di HIV e sifilide come problema di salute pubblica. Il risultato premia test e cure prenatali estesi anche alle comunità remote; resta necessario mantenerli per prevenire nuove infezioni.",
+      "source": "Organizzazione mondiale della sanità",
+      "url": "https://www.who.int/americansamoa/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+      "published_at": "2026-12-01",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "Il 1522 arriva sulla panchina di via Robusti",
-      "description": "Il 4 dicembre gli studenti della 1D dell’ITE Gentili hanno portato sulla panchina di via Robusti a Macerata una targhetta con il numero antiviolenza 1522 e un codice QR per trovare aiuto. Il Comune prevede altre installazioni nei parchi cittadini.",
+      "title": "Una gru per il restauro di Palazzo del Governo",
+      "description": "Il Comune di Macerata ha annunciato il 4 dicembre il montaggio di una gru in piazza della Libertà, dal 9 all’11 dicembre, per restaurare Palazzo del Governo e migliorarne la sicurezza sismica. Previsti divieti di sosta e modifiche ai trasporti.",
       "source": "Comune di Macerata",
-      "url": "https://www.comune.macerata.it/novita/violenza-sulle-donne-i-ragazzi-dellite-gentili-portano-il-1522-sulle-panchine-della-citta/",
+      "url": "https://www.comune.macerata.it/novita/lavori-alla-rete-ferroviaria-modifiche-alla-viabilita-a-borgo-sforzacosta/",
       "published_at": "2026-12-04",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "Biennale College, quattro film verso Venezia 2027",
-      "description": "Il 2 dicembre la Biennale ha annunciato i quattro progetti cinematografici selezionati per la produzione: Il Tempo Sospeso, Miss Prison, Purple Sun e Tesseracto. Le squadre provengono da Italia, Kazakhstan, Regno Unito e Bolivia. Ogni film riceverà 200.000 euro; la presentazione è prevista alla Mostra di Venezia 2027.",
-      "source": "La Biennale di Venezia",
-      "url": "https://www.labiennale.org/en/news/4-final-projects-selected-15th-biennale-college-cinema-2026-27",
-      "published_at": "2026-12-02",
+      "title": "L’Odissea guida le candidature ai Critics Choice",
+      "description": "Annunciate il 4 dicembre, le candidature ai Critics Choice Awards assegnano un primato all’Odissea di Christopher Nolan: diciannove nomination, superando le diciotto di Barbie. Dune: Part Three e La Bola Negra seguono con undici ciascuno. I vincitori saranno proclamati il 3 gennaio 2027, nella cerimonia condotta da Janelle James.",
+      "source": "ABC – Good Morning America",
+      "url": "https://www.goodmorningamerica.com/culture/story/odyssey-leads-nominees-32nd-annual-critics-choice-awards-138673489",
+      "published_at": "2026-12-04",
       "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-06",
+    "data": "2026-12-07",
     "localita": "Macerata",
-    "condizioni": "Nuvolosità in aumento da est, con cielo da parzialmente a prevalentemente coperto.",
-    "min_c": 2.9,
-    "max_c": 8.1,
+    "condizioni": "Nuvole basse al mattino, poi schiarite da nord. Precipitazioni assenti.",
+    "min_c": 0.6,
+    "max_c": 8.3,
     "source": "AMAP – Agrometeo Regione Marche",
-    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/48"
+    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/72"
   },
   "libro": {
-    "titolo": "La boutique del mistero",
-    "autore": "Dino Buzzati",
-    "consiglio": "Trentuno racconti per scoprire quanto possa diventare inquietante la normalità. Buzzati unisce precisione e fantastico: una lettura a piccoli sorsi, capace di lasciare domande anche dopo l’ultima pagina.",
-    "source": "Biblioteche di Bologna – Patto per la lettura",
-    "url": "https://pattoletturabo.comune.bologna.it/lang/it/objects/la-boutique-del-mistero"
+    "titolo": "Il soccombente",
+    "autore": "Thomas Bernhard",
+    "consiglio": "Tre pianisti e l’incontro con il genio di Glenn Gould: Bernhard trasforma il confronto artistico in una domanda bruciante sul valore personale. Da leggere per la forza della voce narrante.",
+    "source": "Adelphi",
+    "url": "https://www.adelphi.it/libro/9788845914935"
   },
   "libri_proposti": [
     {
@@ -268,13 +268,18 @@
       "titolo": "La boutique del mistero",
       "autore": "Dino Buzzati",
       "data": "2026-12-06"
+    },
+    {
+      "titolo": "Il soccombente",
+      "autore": "Thomas Bernhard",
+      "data": "2026-12-07"
     }
   ],
   "viaggio": {
-    "meta": "Ortigia, Sicilia",
-    "consiglio": "Passeggia fino a Piazza Duomo, dove la cattedrale custodisce le colonne del tempio di Atena, poi raggiungi la Fonte Aretusa: due soste per intrecciare architettura e mito.",
-    "source": "Visit Sicily",
-    "url": "https://www.visitsicily.info/attrazione/isola-di-ortigia/"
+    "meta": "Mullerthal, Lussemburgo",
+    "consiglio": "Cerca la cascata Schiessentümpel con il suo ponte di pietra, poi esplora i sentieri tra le rocce d’arenaria: un paesaggio raccolto in cui fermarsi a osservare acqua e bosco.",
+    "source": "Visit Luxembourg",
+    "url": "https://www.visitluxembourg.com/place/mullerthal"
   },
   "viaggi_proposti": [
     {
@@ -444,14 +449,18 @@
     {
       "meta": "Ortigia, Sicilia",
       "data": "2026-12-06"
+    },
+    {
+      "meta": "Mullerthal, Lussemburgo",
+      "data": "2026-12-07"
     }
   ],
   "aforisma": {
-    "testo": "La curiosità è una delle caratteristiche più certe e sicure di un intelletto attivo.",
-    "autore": "Samuel Johnson",
-    "opera": "The Rambler, n. 103, 12 marzo 1751",
+    "testo": "Chi poco pensa molto erra.",
+    "autore": "Leonardo da Vinci",
+    "opera": "Codice H, 119",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Samuel_Johnson#The_Rambler"
+    "url": "https://it.wikiquote.org/wiki/Leonardo_da_Vinci#Aforismi,_novelle_e_profezie"
   },
   "aforismi_proposti": [
     {
@@ -663,17 +672,22 @@
       "testo": "La curiosità è una delle caratteristiche più certe e sicure di un intelletto attivo.",
       "autore": "Samuel Johnson",
       "data": "2026-12-06"
+    },
+    {
+      "testo": "Chi poco pensa molto erra.",
+      "autore": "Leonardo da Vinci",
+      "data": "2026-12-07"
     }
   ],
   "taccuino": {
-    "pensiero": "Scegli un oggetto che vorresti buttare e immagina tre usi completamente diversi: quale trasformazione meriterebbe almeno un tentativo?"
+    "pensiero": "Quale abitudine di famiglia vorresti raccontare a chi verrà dopo? Scrivine l’origine, distinguendo ciò che sai da ciò che immagini."
   },
   "poesia": {
-    "titolo": "In alto",
+    "titolo": "La felicità",
     "autore": "Giovanni Pascoli",
-    "testo": "Nel ciel dorato rotano i rondoni.\nAvessi al cor, come ali, così lena!\nPur l’amerei la negra terra infida,\n\nsol per la gioia di toccarla appena,\nfendendo al ciel non senza acute strida.\nOra quel cielo sembra che m’irrida,\nmentre vado così, grondon grondoni.",
+    "testo": "Quando, all’alba, dall’ombra s’affaccia,\ndiscende le lucide scale\ne vanisce; ecco, dietro la traccia\nd’un fievole sibilo d’ale,\nio la inseguo per monti, per piani,\nnel mare, nel cielo: già in cuore\nio la vedo, già tendo le mani,\ngià tengo la gloria e l’amore...\nAhi! ma solo al tramonto m’appare,\nsu l’orlo dell’ombra, lontano,\ne mi sembra in silenzio accennare\nlontano, lontano, lontano.\nLa via fatta, il trascorso dolore\nm’accenna col tacito dito:\nimprovvisa, con lieve stridore,\ndiscende al silenzio infinito.",
     "source": "Wikisource – Myricae",
-    "url": "https://it.wikisource.org/wiki/Myricae/Le_gioie_del_poeta/In_alto"
+    "url": "https://it.wikisource.org/wiki/Myricae/Elegie/La_felicit%C3%A0"
   },
   "poesie_proposte": [
     {
@@ -770,6 +784,11 @@
       "titolo": "In alto",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-05"
+    },
+    {
+      "titolo": "La felicità",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-07"
     }
   ],
   "vignette_proposte": [
@@ -1076,6 +1095,10 @@
     {
       "pensiero": "Scegli un oggetto che vorresti buttare e immagina tre usi completamente diversi: quale trasformazione meriterebbe almeno un tentativo?",
       "data": "2026-12-06"
+    },
+    {
+      "pensiero": "Quale abitudine di famiglia vorresti raccontare a chi verrà dopo? Scrivine l’origine, distinguendo ciò che sai da ciò che immagini.",
+      "data": "2026-12-07"
     }
   ]
 }
