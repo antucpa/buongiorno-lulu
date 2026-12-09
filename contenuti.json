@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-08",
+  "data": "2026-12-09",
   "notizie": {
     "italia": {
-      "title": "Violenza sulle donne, passa l’iniziativa italiana",
-      "description": "Il 7 dicembre l’Assemblea degli Stati parte della Corte penale internazionale ha approvato una risoluzione contenente un emendamento italiano sulle forme più gravi di violenza contro donne e ragazze. Secondo la Farnesina, il testo richiama anche la loro esclusione sistematica dalla vita pubblica. La questione passerà al Comitato sugli emendamenti per approfondire possibili interventi nell’ambito dello Statuto di Roma.",
-      "source": "Ministero degli Esteri",
-      "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/12/corte-penale-internazionale-approvata-la-proposta-dellitalia-per-rafforzare-il-contrasto-alla-violenza-contro-le-donne/",
-      "published_at": "2026-12-07",
+      "title": "Italia e NASA, accordo per una casa sulla Luna",
+      "description": "L’8 dicembre l’Agenzia Spaziale Italiana e la NASA hanno firmato a Washington un accordo per sviluppare il modulo abitativo lunare MPH, destinato al programma Artemis. Il progetto contribuirà alle infrastrutture per una futura presenza umana sulla Luna. Secondo il ministro Adolfo Urso, sarà costruito a Torino; il governo prevede ricadute industriali e occupazionali per la filiera aerospaziale italiana.",
+      "source": "Quotidiano Nazionale",
+      "url": "https://www.quotidiano.net/politica/modulo-lunare-asi-nasa-meloni-italia-e-protagonista-della-space-economy-337289a0",
+      "published_at": "2026-12-08",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "133 Stati riaffermano le regole della guerra",
-      "description": "In Giordania, il 7 dicembre, 133 Stati hanno firmato una dichiarazione per difendere il diritto internazionale umanitario davanti alle crescenti violazioni nei conflitti. L’iniziativa è promossa da sei Paesi e dal Comitato internazionale della Croce Rossa. Secondo la presidente Mirjana Spoljaric, i firmatari rappresentano oltre l’80% della popolazione mondiale. Mancano però alcune adesioni importanti, fra cui quelle di Israele e Myanmar.",
+      "title": "Germania, l’AfD conquista un governo regionale",
+      "description": "In Germania, l’8 dicembre Ulrich Siegmund dell’AfD è stato eletto presidente della Sassonia-Anhalt al secondo scrutinio, con 44 voti su 83. È il primo governo regionale guidato dall’estrema destra nel Paese dal dopoguerra. Il cancelliere Friedrich Merz ha parlato di una svolta profonda, assicurando la difesa della democrazia. Siegmund respinge la classificazione estremista attribuita alla sezione regionale dai servizi di sicurezza.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/",
-      "published_at": "2026-12-07",
+      "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+      "published_at": "2026-12-08",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Filariosi, risultati incoraggianti in Africa",
-      "description": "Il 4 dicembre l’OMS ha riferito che tutte le undici aree valutate in Uganda hanno superato le verifiche finali sulla filariosi linfatica: un solo positivo fra 17.162 bambini esaminati. Il Paese prepara la richiesta di certificazione dell’eliminazione, non ancora concessa.",
-      "source": "OMS – ESPEN",
-      "url": "https://espen.afro.who.int/updates-events/updates/five-african-countries-finalize-lymphatic-filariasis-elimination-dossiers",
-      "published_at": "2026-12-04",
+      "title": "Namibia, un traguardo contro il tracoma",
+      "description": "Il 2 dicembre l’OMS ha certificato che la Namibia ha eliminato il tracoma come problema di salute pubblica. È il trentacinquesimo Paese a raggiungere questo traguardo contro una causa infettiva di cecità. Continueranno sorveglianza e assistenza per prevenire ricomparse.",
+      "source": "Organizzazione mondiale della sanità",
+      "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+      "published_at": "2026-12-02",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "Piazza Mazzini, il cantiere resta aperto",
-      "description": "A Macerata proseguono i disagi del cantiere elettrico tra piazza Mazzini e via Ciccarelli, previsto in chiusura il 2 dicembre. Cronache Maceratesi segnala il 7 dicembre parcheggi occupati e carreggiata ristretta; rimangono comunque garantiti il traffico e il passaggio pedonale.",
+      "title": "Tari a Macerata: cresce, ma resta sotto la media",
+      "description": "A Macerata la Tari raggiunge 282 euro, in aumento dell’8,1%, ma 62 euro sotto la media nazionale. Il rapporto Cittadinanzattiva, riportato il 7 dicembre, confronta famiglie di tre persone in abitazioni di proprietà di 100 metri quadrati.",
       "source": "Cronache Maceratesi",
-      "url": "https://www.cronachemaceratesi.it/2026/12/07/cantiere-fermo-in-piazza-mazzini-i-disagi-si-prolungano/2135068/",
+      "url": "https://www.cronachemaceratesi.it/2026/12/07/rapporto-tari-2026-a-macerata-cresce-dell81-ma-si-paga-meno-che-a-livello-nazionale/2135160/",
       "published_at": "2026-12-07",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "Otello apre la Scala fra applausi e dissensi",
-      "description": "Il 7 dicembre l’Otello di Verdi ha inaugurato la stagione della Scala, diretto da Myung-Whun Chung con la regia di Damiano Michieletto. Dieci minuti di applausi hanno accolto lo spettacolo, insieme a contestazioni per regia e protagonista Brian Jagde. Particolarmente applauditi Eleonora Buratto e Luca Salsi.",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
-      "published_at": "2026-12-07",
+      "title": "Galileo porta la scienza nel rock di Broadway",
+      "description": "Il 6 dicembre ha debuttato allo Shubert Theatre di Broadway Galileo, musical rock sulle scoperte dello scienziato. Raúl Esparza interpreta il protagonista, diretto da Michael Mayer. Le musiche sono di Zoe Sarnak e Michael Weiner; fra i produttori figurano Bill Nye e Neil deGrasse Tyson.",
+      "source": "Broadway.com",
+      "url": "https://www.broadway.com/buzz/208080/watch-raul-esparza-bill-nye-and-neil-degrasse-tyson-celebrate-opening-night-of-broadways-galileo/",
+      "published_at": "2026-12-08",
       "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-08",
+    "data": "2026-12-09",
     "localita": "Macerata",
-    "condizioni": "Sereno o poco nuvoloso, precipitazioni assenti. Venti deboli.",
-    "min_c": 1.3,
-    "max_c": 10.3,
-    "source": "AMAP – Agrometeo Regione Marche",
-    "url": "https://meteo.regione.marche.it/Previsioni/Giornaliere/96"
+    "condizioni": "Nuvoloso, senza precipitazioni previste.",
+    "min_c": -1.1,
+    "max_c": 12.1,
+    "source": "Meteo POP",
+    "url": "https://www.meteopop.it/previsioni/macerata/"
   },
   "libro": {
-    "titolo": "La tregua",
-    "autore": "Primo Levi",
-    "consiglio": "Il ritorno da Auschwitz attraversa un’Europa disorientata e incontri indimenticabili. Leggilo per lo sguardo preciso e partecipe di Levi, capace di riconoscere la vita che ricomincia senza cancellare il dolore.",
-    "source": "Centro Internazionale di Studi Primo Levi",
-    "url": "https://www.primolevi.it/it/tregua"
+    "titolo": "Il Grande Gatsby",
+    "autore": "F. Scott Fitzgerald",
+    "consiglio": "Dietro le feste di Long Island, Fitzgerald racconta desideri, solitudini e illusioni sociali. Leggilo per la precisione con cui distingue ciò che mostriamo da ciò che inseguiamo.",
+    "source": "Giunti Editore",
+    "url": "https://giunti.it/products/il-grande-gatsby-fitzgerald-f-scott-9788809950535"
   },
   "libri_proposti": [
     {
@@ -278,13 +278,18 @@
       "titolo": "La tregua",
       "autore": "Primo Levi",
       "data": "2026-12-08"
+    },
+    {
+      "titolo": "Il Grande Gatsby",
+      "autore": "F. Scott Fitzgerald",
+      "data": "2026-12-09"
     }
   ],
   "viaggio": {
-    "meta": "Arezzo, Toscana – Italia",
-    "consiglio": "Entra nella Basilica di San Francesco per gli affreschi di Piero della Francesca, poi passeggia in Piazza Grande: due modi diversi di osservare la bellezza delle proporzioni.",
-    "source": "Visit Tuscany",
-    "url": "https://www.visittuscany.com/en/itineraries/one-day-in-arezzo/"
+    "meta": "Lahemaa, Estonia",
+    "consiglio": "Segui il sentiero della torbiera di Viru, tra boschi e antiche dune, poi osserva il paesaggio dalla torre panoramica: un invito a scoprire l’Estonia naturale.",
+    "source": "Visit Estonia",
+    "url": "https://visitestonia.com/en/viru-bog-study-trail"
   },
   "viaggi_proposti": [
     {
@@ -462,14 +467,18 @@
     {
       "meta": "Arezzo, Toscana – Italia",
       "data": "2026-12-08"
+    },
+    {
+      "meta": "Lahemaa, Estonia",
+      "data": "2026-12-09"
     }
   ],
   "aforisma": {
-    "testo": "Piccoli e grandi rendi ognun contento,\nché di tutti si ha d'uopo in questo mondo.",
-    "autore": "Jean de La Fontaine",
-    "opera": "Il Leone e il Topo, II, XI",
+    "testo": "Io non scrivo mai il mio nome sui libri che compro se non dopo di averli letti, perché allora soltanto posso dirli miei.",
+    "autore": "Carlo Dossi",
+    "opera": "Note azzurre, n. 2334",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Jean_de_La_Fontaine#Le_favole"
+    "url": "https://it.wikiquote.org/wiki/Carlo_Dossi#Note_azzurre"
   },
   "aforismi_proposti": [
     {
@@ -691,17 +700,22 @@
       "testo": "Piccoli e grandi rendi ognun contento,\nché di tutti si ha d'uopo in questo mondo.",
       "autore": "Jean de La Fontaine",
       "data": "2026-12-08"
+    },
+    {
+      "testo": "Io non scrivo mai il mio nome sui libri che compro se non dopo di averli letti, perché allora soltanto posso dirli miei.",
+      "autore": "Carlo Dossi",
+      "data": "2026-12-09"
     }
   ],
   "taccuino": {
-    "pensiero": "Ritaglia una finestra in un cartoncino e inquadra un angolo della stanza: che cosa diventa interessante quando scegli i confini?"
+    "pensiero": "Chiedi a qualcuno quale piccola scoperta gli ha cambiato idea di recente: sapresti accogliere una risposta diversa dalla tua?"
   },
   "poesia": {
-    "titolo": "La felicità",
+    "titolo": "Pioggia",
     "autore": "Giovanni Pascoli",
-    "testo": "Quando, all’alba, dall’ombra s’affaccia,\ndiscende le lucide scale\ne vanisce; ecco, dietro la traccia\nd’un fievole sibilo d’ale,\nio la inseguo per monti, per piani,\nnel mare, nel cielo: già in cuore\nio la vedo, già tendo le mani,\ngià tengo la gloria e l’amore...\nAhi! ma solo al tramonto m’appare,\nsu l’orlo dell’ombra, lontano,\ne mi sembra in silenzio accennare\nlontano, lontano, lontano.\nLa via fatta, il trascorso dolore\nm’accenna col tacito dito:\nimprovvisa, con lieve stridore,\ndiscende al silenzio infinito.",
-    "source": "Wikisource – Myricae",
-    "url": "https://it.wikisource.org/wiki/Myricae/Elegie/La_felicit%C3%A0"
+    "testo": "Cantava al buio d’aia in aia il gallo.\nE gracidò nel bosco la cornacchia:\nil sole si mostrava a finestrelle.\nIl sol dorò la nebbia della macchia,\npoi si nascose; e piovve a catinelle.\nPoi tra il cantare delle raganelle\nguizzò sui campi un raggio lungo e giallo.\nStupìano i rondinotti dell’estate\ndi quel sottile scendere di spille:\nera un brusìo con languide sorsate\ne chiazze larghe e picchi a mille a mille;\npoi singhiozzi, e gocciar rado di stille:\ndi stille d’oro in coppe di cristallo.",
+    "source": "Wikisource",
+    "url": "https://it.wikisource.org/wiki/Myricae/In_campagna/Pioggia"
   },
   "poesie_proposte": [
     {
@@ -803,6 +817,11 @@
       "titolo": "La felicità",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-07"
+    },
+    {
+      "titolo": "Pioggia",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-09"
     }
   ],
   "vignette_proposte": [
@@ -1124,6 +1143,10 @@
     {
       "pensiero": "Ritaglia una finestra in un cartoncino e inquadra un angolo della stanza: che cosa diventa interessante quando scegli i confini?",
       "data": "2026-12-08"
+    },
+    {
+      "pensiero": "Chiedi a qualcuno quale piccola scoperta gli ha cambiato idea di recente: sapresti accogliere una risposta diversa dalla tua?",
+      "data": "2026-12-09"
     }
   ]
 }
