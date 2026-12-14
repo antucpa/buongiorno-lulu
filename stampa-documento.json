@@ -1,26 +1,26 @@
 {
-  "data": "2026-12-13",
-  "generata_alle": "2026-12-13T20:01:50.638607+01:00",
+  "data": "2026-12-14",
+  "generata_alle": "2026-12-14T07:02:43.331819+01:00",
   "risoluzione": 300,
   "tipo": "srgb_8",
   "documenti": {
     "pdf": {
       "file": "giornale.pdf",
       "formato": "application/pdf",
-      "byte": 113271,
-      "sha256": "b60e506438b5efe37d85533072b32e2ef7563a24094880231caceb69d180366e"
+      "byte": 138521,
+      "sha256": "b42c8263b378bf9f14de4324e1e2221b524d0f13385742ee66ee3b7bac2d7082"
     },
     "pwg": {
       "file": "giornale.pwg",
       "formato": "image/pwg-raster",
-      "byte": 959463,
-      "sha256": "edfdfc3b12a0c037e3c4ad76bd4cbea897f05d1412af15d76e941fc42ad383c0"
+      "byte": 1058165,
+      "sha256": "bb7c9dc76f378980ec7f6e0302d8da3f9c1ba10891d5cf41d6046870aa9376ac"
     },
     "urf": {
       "file": "giornale.urf",
       "formato": "image/urf",
-      "byte": 957707,
-      "sha256": "2aad96298e657f8da16b1a1c83fba983ce3bcb465d68644ca4fd5300060ab719"
+      "byte": 1056409,
+      "sha256": "8a9e8aaa55023935d110e9eb9b7947c882352c9d8385d7c3cd2866544360e1f3"
     }
   }
 }
