@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "notizie": {
     "italia": {
-      "title": "Meloni in Florida per il G20",
-      "description": "Giorgia Meloni è arrivata in Florida per il G20 del 14 e 15 dicembre, accompagnata dal ministro dell’Economia Giancarlo Giorgetti. Al vertice ospitato da Donald Trump si discuterà di crescita, energia e innovazione. La dichiarazione finale è ancora in negoziato. Sullo sfondo resta il sostegno all’Ucraina, mentre è confermato un incontro con la premier giapponese Sanae Takaichi.",
+      "title": "Sentenze e IA, il Csm sanziona una giudice",
+      "description": "Il Consiglio superiore della magistratura ha censurato una giudice della Corte d’Appello di Torino per il comportamento gravemente scorretto verso parti, avvocati e colleghi in 27 procedimenti. Secondo l’accusa, sentenze elaborate con ChatGPT senza controllo contenevano riferimenti giurisprudenziali inesistenti. La magistrata è stata invece assolta dall’altro addebito, relativo alla violazione dei doveri di correttezza e diligenza nella redazione delle decisioni.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/meloni-in-volo-per-miami-domani-il-g20-e-la-cena-dei-leader-a-mar_44bb63cb-2f0a-4574-be9a-3c5d84d92a67.html",
-      "published_at": "2026-12-13",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html",
+      "published_at": "2026-12-14",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "Israele invita il ministro ucraino",
-      "description": "Il ministro degli Esteri israeliano Yair Lapid ha invitato il collega ucraino Andrii Sybiha a visitare Israele. Nel colloquio telefonico del 13 dicembre ha ribadito il sostegno alla sovranità e all’integrità territoriale dell’Ucraina, esprimendo cordoglio per le vittime civili degli attacchi russi. Sybiha ha accolto favorevolmente il dialogo: le rispettive squadre stanno coordinando l’incontro, che non si è ancora svolto.",
-      "source": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/israels-new-foreign-minister-invites-ukrainian-counterpart-to-visit-expresses-condolences-over-russian-attacks/",
-      "published_at": "2026-12-13",
+      "title": "Ucraina, annunciata una tregua per Natale",
+      "description": "Donald Trump ha annunciato al G20 una tregua completa tra Russia e Ucraina per il 24, 25 e 26 dicembre. Zelensky ha confermato la disponibilità ucraina, indicando la pausa come occasione per discutere una pace più ampia. Mosca ha dichiarato che fermerà attacchi aerei, missilistici e d’artiglieria. L’accordo riguarda giorni futuri: la sua applicazione sul campo resta da verificare.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+      "published_at": "2026-12-14",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Una prima terapia per la carenza di PDH",
-      "description": "L’11 dicembre la FDA statunitense ha approvato Kindosys, prima terapia per il deficit primario del complesso della piruvato deidrogenasi. Questa rara malattia ereditaria compromette la produzione di energia nelle cellule. Il trattamento orale richiede dosaggio personalizzato e controlli specialistici.",
-      "source": "FDA",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "published_at": "2026-12-11",
+      "title": "Portogallo, elettricità soprattutto rinnovabile",
+      "description": "Secondo i dati APREN diffusi il 14 dicembre, a novembre le rinnovabili hanno prodotto il 76,9% dell’elettricità del Portogallo continentale, soprattutto grazie a vento e acqua. Per 105 ore non consecutive, la produzione rinnovabile ha coperto interamente i consumi.",
+      "source": "Euronews",
+      "url": "https://it.euronews.com/2026/12/14/portogallo-a-novembre-il-769-dellelettricita-arriva-da-fonti-rinnovabili",
+      "published_at": "2026-12-14",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "Macerata nel documentario su Matteo Ricci",
-      "description": "Una troupe cinese ha girato l’11 dicembre a Macerata un documentario su Matteo Ricci e la collaborazione con Xu Guangqi nella traduzione degli Elementi di Euclide. Le riprese hanno coinvolto anche la biblioteca Mozzi Borgetti e i suoi documenti storici.",
-      "source": "Radio Nuova",
-      "url": "https://www.radionuova.com/2026/12/12/143643/",
-      "published_at": "2026-12-12",
+      "title": "Giocattoli per i bambini in Pediatria",
+      "description": "Il 14 dicembre la segreteria provinciale Unarma ha consegnato giochi donati da Clementoni ai bambini ricoverati nella Pediatria dell’ospedale di Macerata. Un rappresentante dell’associazione dei carabinieri, vestito da Babbo Natale, ha accompagnato l’iniziativa insieme al personale sanitario.",
+      "source": "Picchio News",
+      "url": "https://picchionews.it/curiosita/macerata-giocattoli-in-dono-ai-piccoli-pazienti-della-pediatria-la-visita-del-babbo-natale-in-divisa",
+      "published_at": "2026-12-14",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "Dreamgirls torna a Broadway nel 2027",
-      "description": "Annunciato il 9 dicembre, il nuovo allestimento di Dreamgirls debutterà ufficialmente il 21 ottobre 2027 al Broadhurst Theatre di New York. Camille A. Brown curerà regia e coreografie; Jennifer Hudson figura tra i produttori. Il cast sarà comunicato successivamente, mentre le anteprime inizieranno il 23 settembre.",
-      "source": "Sonia Friedman Productions",
-      "url": "https://www.soniafriedman.com/news/dreamgirls-offcial-broadway-announcement",
-      "published_at": "2026-12-09",
+      "title": "Sundance, 65 cortometraggi per il nuovo inizio",
+      "description": "Il Sundance Institute ha annunciato il 14 dicembre i 65 cortometraggi del festival 2027, selezionati fra 10.512 candidature. Rappresentano trenta Paesi e territori e saranno distribuiti in nove programmi. La prima edizione nella nuova sede di Boulder, in Colorado, si svolgerà dal 21 al 31 gennaio.",
+      "source": "Sundance Institute",
+      "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-short-film-program-for-its-first-edition-in-boulder-colorado/",
+      "published_at": "2026-12-14",
       "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-14",
+    "data": "2026-12-15",
     "localita": "Macerata",
-    "condizioni": "Nuvole e schiarite, più sole nel pomeriggio; precipitazioni non previste.",
-    "min_c": 0.2,
-    "max_c": 10.4,
-    "source": "Meteopop",
+    "condizioni": "Nebbia mattutina, nuvole nel pomeriggio e schiarite serali. Tempo asciutto.",
+    "min_c": -0.1,
+    "max_c": 11.1,
+    "source": "Meteo POP",
     "url": "https://www.meteopop.it/previsioni/macerata/"
   },
   "libro": {
-    "titolo": "Il segreto del Bosco Vecchio",
-    "autore": "Dino Buzzati",
-    "consiglio": "Un bosco abitato da presenze fantastiche invita a interrogare il rapporto fra possesso e rispetto della natura. Buzzati unisce meraviglia e inquietudine in una fiaba capace di parlare agli adulti.",
-    "source": "Mondadori",
-    "url": "https://www.ragazzimondadori.it/libri/il-segreto-del-bosco-vecchio-dino-buzzati-9788804778547/"
+    "titolo": "Stoner",
+    "autore": "John Williams",
+    "consiglio": "La vita discreta di un professore diventa un’indagine sulle scelte che ci definiscono. Leggilo per scoprire quanto possano pesare una passione coltivata e le parole non dette.",
+    "source": "New York Review Books",
+    "url": "https://www.nyrb.com/products/stoner"
   },
   "libri_proposti": [
     {
@@ -308,13 +308,18 @@
       "titolo": "Il segreto del Bosco Vecchio",
       "autore": "Dino Buzzati",
       "data": "2026-12-14"
+    },
+    {
+      "titolo": "Stoner",
+      "autore": "John Williams",
+      "data": "2026-12-15"
     }
   ],
   "viaggio": {
-    "meta": "Bobbio, Emilia-Romagna – Italia",
-    "consiglio": "Attraversa il Ponte Vecchio sulla Trebbia e scopri la basilica di San Colombano: due luoghi per leggere, fra pietra e paesaggio, la storia di questo borgo emiliano.",
-    "source": "Italia.it",
-    "url": "https://www.italia.it/it/emilia-romagna/bobbio"
+    "meta": "Ypres, Fiandre – Belgio",
+    "consiglio": "Visita il Mercato dei Tessuti ricostruito e il museo In Flanders Fields: le vicende personali della Grande Guerra aiutano a leggere questa città oltre la bellezza delle facciate.",
+    "source": "Visit Bruges",
+    "url": "https://www.visitbruges.be/en/things-to-do/ieper-ypres"
   },
   "viaggi_proposti": [
     {
@@ -516,14 +521,18 @@
     {
       "meta": "Bobbio, Emilia-Romagna – Italia",
       "data": "2026-12-14"
+    },
+    {
+      "meta": "Ypres, Fiandre – Belgio",
+      "data": "2026-12-15"
     }
   ],
   "aforisma": {
-    "testo": "Raffigura l'ideale della calma con l'immagine di un gatto seduto.",
-    "autore": "Jules Renard",
-    "opera": "Diario, 30 gennaio 1889",
+    "testo": "Come sarà possibile attutare i balordi, se mentre voi impugnate una loro sciocchezza, vi si fanno incontro con un'altra maggiore?",
+    "autore": "Galileo Galilei",
+    "opera": "Frammenti in risposta a Colombe e Grazia, p. 444",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Jules_Renard#Diario_1887-1910"
+    "url": "https://it.wikiquote.org/wiki/Galileo_Galilei#Citazioni_di_Galileo_Galilei"
   },
   "aforismi_proposti": [
     {
@@ -775,17 +784,22 @@
       "testo": "Raffigura l'ideale della calma con l'immagine di un gatto seduto.",
       "autore": "Jules Renard",
       "data": "2026-12-14"
+    },
+    {
+      "testo": "Come sarà possibile attutare i balordi, se mentre voi impugnate una loro sciocchezza, vi si fanno incontro con un'altra maggiore?",
+      "autore": "Galileo Galilei",
+      "data": "2026-12-15"
     }
   ],
   "taccuino": {
-    "pensiero": "Immagina una biblioteca organizzata per emozioni anziché per autori: su quale scaffale metteresti il libro che stai leggendo?"
+    "pensiero": "Chiedi a qualcuno di mostrarti come annoda una sciarpa: quante piccole conoscenze passano da una persona all’altra senza diventare mai lezioni?"
   },
   "poesia": {
-    "titolo": "Rammarico",
+    "titolo": "Gloria",
     "autore": "Giovanni Pascoli",
-    "testo": "Chi questo nuovo pianto in cuor mi pone?\nVerso Occidente, o dolce madre Aurora,\nda te lontano la mia vita è corsa.\nIl cielo s’alza e tutto trascolora;\npassano stelle e stelle in lenta corsa;\nemerge dall’azzurro la grand’Orsa,\ne sta nell’arme fulgido Orïone.\n\nCome più lieta la tua vista, quando\nun poco accenni delle rosee dita;\ne la greggia s’avvia scampanellando,\nesce il bifolco e rauco i bovi incìta,\ncanta lassù la lodola — apparita\necco Giulietta, e piange, al suo balcone! —",
-    "source": "Wikisource",
-    "url": "https://it.wikisource.org/wiki/Myricae/Tristezze/Rammarico"
+    "testo": "— Al santo monte non verrai, Belacqua? —\nIo non verrò: l’andare in su che porta?\nLungi è la Gloria, e piedi e mani vuole;\ne là non s’apre che al pregar la porta,\ne qui star dietro il sasso a me non duole,\ned ascoltare le cicale al sole,\ne le rane che gracidano, Acqua acqua!",
+    "source": "Wikisource – Myricae",
+    "url": "https://it.wikisource.org/wiki/Myricae/Le_gioie_del_poeta/Gloria"
   },
   "poesie_proposte": [
     {
@@ -902,6 +916,11 @@
       "titolo": "Rammarico",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-13"
+    },
+    {
+      "titolo": "Gloria",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-15"
     }
   ],
   "vignette_proposte": [
@@ -1268,6 +1287,10 @@
     {
       "pensiero": "Immagina una biblioteca organizzata per emozioni anziché per autori: su quale scaffale metteresti il libro che stai leggendo?",
       "data": "2026-12-14"
+    },
+    {
+      "pensiero": "Chiedi a qualcuno di mostrarti come annoda una sciarpa: quante piccole conoscenze passano da una persona all’altra senza diventare mai lezioni?",
+      "data": "2026-12-15"
     }
   ]
 }
