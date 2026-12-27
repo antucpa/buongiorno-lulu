@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "notizie": {
     "italia": {
-      "title": "Agriturismi, attese oltre due milioni di presenze",
-      "description": "Per le feste dal 24 dicembre al 6 gennaio, Coldiretti, Campagna Amica e Terranostra stimano oltre 2,1 milioni di presenze negli agriturismi italiani, contando pernottamenti, pranzi e cene: il 6% in più rispetto all’anno scorso. Secondo i dati pubblicati il 25 dicembre, oltre 330mila ospiti dormiranno nelle strutture, mediamente tre notti. La Toscana guida le preferenze.",
-      "source": "TTG Italia",
-      "url": "https://www.ttgitalia.com/incoming/coldiretti-per-le-feste-6-per-le-presenze-in-agriturismo-MB27150491",
-      "published_at": "2026-12-25",
+      "title": "Sulle Alpi cresce il pericolo di valanghe",
+      "description": "Le nevicate natalizie e il rialzo delle temperature aumentano il rischio di valanghe lungo l’arco alpino. Secondo i bollettini citati dall’ANSA il 26 dicembre, in alcune zone dell’Alto Adige il pericolo raggiunge il grado quattro su cinque, mentre sulle Alpi occidentali prevale quello moderato. Neve fresca e accumuli trasportati dal vento possono staccarsi facilmente, soprattutto oltre duemila metri.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html",
+      "published_at": "2026-12-26",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "Una nave militare statunitense al largo di Cuba",
-      "description": "Reuters ha verificato un video girato il 24 dicembre da una nave da crociera: mostra l’unità militare statunitense Hershel Woody Williams a dodici chilometri dalla costa cubana. La notizia arriva mentre crescono le tensioni tra Washington e L’Avana. Gli Stati Uniti hanno svolto esercitazioni nei Caraibi; Cuba aggiorna i piani difensivi. L’avvistamento non conferma le voci di un attacco imminente.",
+      "title": "Kashmir, sette morti dopo le forti nevicate",
+      "description": "Nel Kashmir indiano, il 26 dicembre una valanga ha ucciso almeno tre persone nella zona di Gurez; un masso caduto su un’automobile ha provocato la morte di quattro turisti. Le nevicate hanno danneggiato abitazioni e interrotto collegamenti stradali. L’aeroporto di Srinagar ha annunciato la sospensione dei voli. Il servizio meteorologico indiano prevede altra neve intensa fino al 28 dicembre.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
       "published_at": "2026-12-26",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Spesa sospesa, un aiuto alle famiglie",
-      "description": "Torna la spesa sospesa nei mercati di Campagna Amica: cibo donato e invenduti vanno a chi ha bisogno, tramite Comuni e associazioni. Secondo l’ANSA del 24 dicembre, negli anni ha aiutato oltre quattrocentomila famiglie in tutta Italia.",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html",
-      "published_at": "2026-12-24",
-      "ambito": "nazionale"
+      "title": "OSCE, accordo per superare lo stallo",
+      "description": "Il 26 dicembre la Svizzera ha annunciato un accordo sulle presidenze OSCE fino al 2030, superando uno stallo che minacciava l’organizzazione. È un passo verso la continuità del dialogo: l’adozione resta subordinata a cinque giorni senza obiezioni degli Stati.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/",
+      "published_at": "2026-12-26",
+      "ambito": "internazionale"
     },
     "marche": {
-      "title": "A San Giorgio, una favola sull’AI e gli abbracci",
-      "description": "Nella messa di Natale a San Giorgio, a Macerata, il vescovo Nazzareno Marconi ha raccontato una favola ambientata nel futuro. Un bambino chiede all’intelligenza artificiale di riconciliare padre e nonno: il racconto invita a riscoprire incontri, dialogo e abbracci.",
+      "title": "Balducci, rimonta vincente al Fontescodella",
+      "description": "Il 26 dicembre, al Fontescodella di Macerata, la Cbf Balducci ha battuto 3-2 la Omag Consolini nella serie A1 di pallavolo femminile. Sotto due set a uno, ha ribaltato la partita. Piomboni, migliore in campo, ha segnato 21 punti.",
       "source": "Cronache Maceratesi",
-      "url": "https://www.cronachemaceratesi.it/2026/12/25/la-favola-di-natale-del-vescovo-lamico-ai-che-non-sa-abbracciare/2141339/",
-      "published_at": "2026-12-25",
+      "url": "https://www.cronachemaceratesi.it/2026/12/26/la-cbf-balducci-risorge-tra-le-mura-amiche-e-batte-la-omag-consolini-al-tie-break/2141760/",
+      "published_at": "2026-12-26",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "Avengers: Doomsday guida gli incassi italiani",
-      "description": "Avengers: Doomsday ha superato 20,7 milioni di euro e 2,3 milioni di spettatori in Italia dal debutto del 16 dicembre. Lo riferisce CineGuru il 25 dicembre, sui dati Cinetel della Vigilia. Il film resta primo davanti a Dune – Parte tre e Nella gioia e nel dolore.",
-      "source": "CineGuru / Cinetel",
-      "url": "https://www.cineguru.it/avengers-doomsday-guida-il-box-office-della-vigilia-di-natale/",
-      "published_at": "2026-12-25",
-      "ambito": "nazionale"
+      "title": "Un nuovo futuro per l’Ed Sullivan Theater",
+      "description": "L’Ed Sullivan Theater di New York potrebbe tornare a ospitare spettacoli di Broadway oppure concerti. BroadwayWorld riferisce il 26 dicembre che Paramount Skydance valuta entrambe le possibilità dopo la conclusione del programma di Stephen Colbert. Nessun progetto è confermato: mancano ancora permessi e annunci ufficiali.",
+      "source": "BroadwayWorld",
+      "url": "https://www.broadwayworld.com/article/Ed-Sullivan-Theater-Could-Return-To-Broadway-Or-Become-Live-Music-Venue-20261226",
+      "published_at": "2026-12-26",
+      "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-26",
+    "data": "2026-12-27",
     "localita": "Macerata",
-    "condizioni": "Sole al mattino, poche nubi nel pomeriggio e nuvolosità sparsa in serata.",
-    "min_c": 5,
-    "max_c": 10,
+    "condizioni": "Cielo parzialmente nuvoloso.",
+    "min_c": 1,
+    "max_c": 11,
     "source": "iLMeteo.it",
-    "url": "https://www.ilmeteo.it/meteo/macerata"
+    "url": "https://www.ilmeteo.it/meteo/macerata/giornaliero"
   },
   "libro": {
-    "titolo": "La storia",
-    "autore": "Elsa Morante",
-    "consiglio": "Un romanzo per guardare la guerra dalla parte delle vite comuni. Nella Roma ferita, Morante dà voce a chi subisce la storia senza poterla decidere.",
-    "source": "Biblioteca dell’Archiginnasio",
-    "url": "https://www.archiginnasio.it/lang/it/objects/la-storia-romanzo"
+    "titolo": "Jane Eyre",
+    "autore": "Charlotte Brontë",
+    "consiglio": "Per incontrare una protagonista che difende la propria dignità anche nell’amore. La voce di Jane attraversa solitudine e desiderio, trasformando un romanzo ottocentesco in un dialogo vicino.",
+    "source": "Feltrinelli Editore",
+    "url": "https://www.feltrinellieditore.it/opera/jane-eyre/"
   },
   "libri_proposti": [
     {
@@ -368,13 +368,18 @@
       "titolo": "La storia",
       "autore": "Elsa Morante",
       "data": "2026-12-26"
+    },
+    {
+      "titolo": "Jane Eyre",
+      "autore": "Charlotte Brontë",
+      "data": "2026-12-27"
     }
   ],
   "viaggio": {
-    "meta": "Feltre, Veneto — Italia",
-    "consiglio": "Sali nella città murata fino a Piazza Maggiore, tra fontane e palazzi affrescati. Scopri il Teatro della Sena, piccolo gioiello che racconta la vocazione culturale di Feltre.",
-    "source": "Visit Dolomiti Bellunesi",
-    "url": "https://www.visitdolomitibellunesi.com/it/scopri-le-dolomiti-bellunesi/localita/valbelluna/feltre"
+    "meta": "Viljandi, Estonia",
+    "consiglio": "Esplora le rovine del castello medievale e il parco sulle colline. Dal ponte sospeso e dalle antiche mura, lascia spaziare lo sguardo sul lago di Viljandi.",
+    "source": "Visit Estonia",
+    "url": "https://visitestonia.com/en/ruins-of-the-viljandi-order-castle"
   },
   "viaggi_proposti": [
     {
@@ -624,14 +629,18 @@
     {
       "meta": "Feltre, Veneto — Italia",
       "data": "2026-12-26"
+    },
+    {
+      "meta": "Viljandi, Estonia",
+      "data": "2026-12-27"
     }
   ],
   "aforisma": {
-    "testo": "La vita non è lunga e non dobbiamo trascorrerne troppa parte nel discutere oziosamente come meglio usarne.",
-    "autore": "Samuel Johnson",
-    "opera": "Boswell, Vita di Samuel Johnson, I, p. 430",
+    "testo": "Sulle opere buone e generose non si mercanteggia mai: né bisogna farle coll'intenzione di ripigliarci sopra il frutto e l'usura.",
+    "autore": "Carlo Collodi",
+    "opera": "I racconti delle fate, La bella dai capelli d’oro",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Samuel_Johnson"
+    "url": "https://it.wikiquote.org/wiki/Carlo_Collodi#La_bella_dai_capelli_d’oro"
   },
   "aforismi_proposti": [
     {
@@ -943,17 +952,22 @@
       "testo": "La vita non è lunga e non dobbiamo trascorrerne troppa parte nel discutere oziosamente come meglio usarne.",
       "autore": "Samuel Johnson",
       "data": "2026-12-26"
+    },
+    {
+      "testo": "Sulle opere buone e generose non si mercanteggia mai: né bisogna farle coll'intenzione di ripigliarci sopra il frutto e l'usura.",
+      "autore": "Carlo Collodi",
+      "data": "2026-12-27"
     }
   ],
   "taccuino": {
-    "pensiero": "Fai una pausa tra due impegni senza riempirla subito: quale suono torna udibile quando lasci riposare per un momento la fretta?"
+    "pensiero": "Scegli una fotografia senza persone e inventa chi potrebbe essere appena uscito dall’inquadratura: quale storia suggeriscono gli indizi rimasti?"
   },
   "poesia": {
-    "titolo": "Carrettiere",
+    "titolo": "Sera d’ottobre",
     "autore": "Giovanni Pascoli",
-    "testo": "O carrettiere che dai neri monti\nvieni tranquillo, e fosti nella notte\nsotto ardue rupi, sopra aerei ponti;\n\nche mai diceva il querulo aquilone\nche muggìa nelle forre e tra le grotte?\nMa tu dormivi sopra il tuo carbone.\n\nA mano a mano lungo lo stradale\nvenìa fischiando un soffio di procella:\nma tu sognavi ch’era di natale;\nudivi i suoni d’una cennamella.",
+    "testo": "Lungo la strada vedi su la siepe\nridere a mazzi le vermiglie bacche:\nnei campi arati tornano al presepe\n    tarde le vacche.\n\nVien per la strada un povero che il lento\npasso tra foglie stridule trascina:\nnei campi intuona una fanciulla al vento:\n    Fiore di spina!...",
     "source": "Wikisource",
-    "url": "https://it.wikisource.org/wiki/Myricae/L%27ultima_passeggiata/Carrettiere"
+    "url": "https://it.wikisource.org/wiki/Myricae/In_campagna/Sera_d%27ottobre"
   },
   "poesie_proposte": [
     {
@@ -1100,6 +1114,11 @@
       "titolo": "Carrettiere",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-25"
+    },
+    {
+      "titolo": "Sera d’ottobre",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-27"
     }
   ],
   "vignette_proposte": [
@@ -1556,6 +1575,10 @@
     {
       "pensiero": "Fai una pausa tra due impegni senza riempirla subito: quale suono torna udibile quando lasci riposare per un momento la fretta?",
       "data": "2026-12-26"
+    },
+    {
+      "pensiero": "Scegli una fotografia senza persone e inventa chi potrebbe essere appena uscito dall’inquadratura: quale storia suggeriscono gli indizi rimasti?",
+      "data": "2026-12-27"
     }
   ]
 }
