@@ -1,62 +1,62 @@
 {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "notizie": {
     "italia": {
-      "title": "Manovra al Senato, voto finale atteso il 29",
-      "description": "Il Senato ha avviato il 27 dicembre l’esame della legge di bilancio, già approvata dalla Camera. Il testo è atteso in aula oggi alle 15, con voto finale previsto il 29. Le opposizioni hanno presentato 1.200 emendamenti. La maggioranza punta a evitare modifiche: l’approvazione entro fine anno serve a scongiurare l’esercizio provvisorio, che limita la gestione della spesa pubblica.",
+      "title": "Pnrr, versata all’Italia l’ultima rata",
+      "description": "La Commissione europea ha versato il 28 dicembre all’Italia l’ultima rata del Pnrr: 28,4 miliardi di euro. Il totale ricevuto sale così a 194,4 miliardi, l’intera dotazione del piano nazionale. Secondo Bruxelles, tutti i traguardi e gli obiettivi previsti sono stati raggiunti. Si chiude il ciclo dei pagamenti europei avviato per sostenere la ripresa dopo la pandemia.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
-      "published_at": "2026-12-27",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
+      "published_at": "2026-12-28",
       "ambito": "nazionale"
     },
     "mondo": {
-      "title": "USA-Iran, riferita una proposta di colloqui",
-      "description": "Un alto funzionario iraniano ha riferito a Reuters il 27 dicembre che il vicepresidente statunitense JD Vance ha proposto colloqui diretti per sbloccare i negoziati ed evitare nuovi combattimenti. L’invito risalirebbe a tre settimane prima e Teheran non avrebbe ancora risposto. Restano divergenze sul nucleare e sulle garanzie di sicurezza. La Casa Bianca non ha commentato immediatamente la notizia.",
+      "title": "Cuba, l’ONU chiede di fermare l’escalation",
+      "description": "Il segretario generale dell’ONU António Guterres ha condannato il 28 dicembre gli attacchi statunitensi a Cuba, giudicandoli contrari al diritto internazionale. Ha chiesto moderazione e dialogo tra Washington e L’Avana. Secondo le autorità cubane, il raid ha danneggiato una struttura militare e ferito una persona. Trump sostiene che l’operazione abbia distrutto droni e altre armi dirette contro gli Stati Uniti.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
-      "published_at": "2026-12-27",
+      "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/",
+      "published_at": "2026-12-28",
       "ambito": "internazionale"
     },
     "buona": {
-      "title": "Australia, più spazio alla natura protetta",
-      "description": "L’acquisto di Martins Well Station permetterà di ampliare il parco nazionale australiano Ikara-Flinders Ranges fino a quasi 215.000 ettari. La notizia, pubblicata il 27 dicembre, riguarda 105.000 ettari destinati alla conservazione, con habitat di specie minacciate e fossili ediacarani.",
-      "source": "Glam Adelaide",
-      "url": "https://glamadelaide.com.au/flinders-ranges-national-park-to-undergo-6-75-million-expansion/",
-      "published_at": "2026-12-27",
+      "title": "Zambia, soccorsi più sicuri per i ranger",
+      "description": "IFAW riferisce il 28 dicembre di aver assicurato 46 operatori della conservazione in Zambia, soprattutto guardie comunitarie. La copertura Ranger Protect permette evacuazioni e cure mediche d’emergenza: un aiuto concreto per chi protegge la fauna in aree remote.",
+      "source": "IFAW",
+      "url": "https://www.ifaw.org/international/journal/protecting-wildlife-rangers-zambia",
+      "published_at": "2026-12-28",
       "ambito": "internazionale"
     },
     "marche": {
-      "title": "Villa Ficana rivive con il presepe",
-      "description": "Il 26 dicembre Villa Ficana, a Macerata, ha ospitato la diciannovesima edizione del presepe vivente. Circa cento figuranti hanno animato le case di terra e paglia con la Natività e antichi mestieri. L’associazione Santa Croce ha organizzato l’iniziativa.",
+      "title": "Macerata prepara il Capodanno in piazza",
+      "description": "Macerata festeggerà il nuovo anno in piazza della Libertà il 31 dicembre, dalle 22, con la band Authentica e un successivo dj set. Il programma, annunciato il 28 dicembre, comprende navette gratuite dai Giardini Diaz, dalle 21 alle 2.30.",
       "source": "Cronache Maceratesi",
-      "url": "https://www.cronachemaceratesi.it/2026/12/27/presepe-vivente-di-villa-ficana-oltre-cento-figuranti-per-la-nativita-nelle-abitazioni-di-terra-e-paglia-video/2142034/",
-      "published_at": "2026-12-27",
+      "url": "https://www.cronachemaceratesi.it/2026/12/28/countdown-verso-il-capodanno-in-piazza-vogliamo-che-il-centro-sia-il-cuore-pulsante-della-citta/2142163/",
+      "published_at": "2026-12-28",
       "ambito": "macerata"
     },
     "cultura": {
-      "title": "Avengers guida gli incassi di Natale",
-      "description": "Secondo le stime degli studios diffuse il 27 dicembre, Avengers: Doomsday ha incassato 118 milioni di dollari nel secondo fine settimana nelle sale di Stati Uniti e Canada. Il film Marvel raggiunge 1,5 miliardi nel mondo, precedendo le nuove uscite natalizie. I dati restano provvisori.",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
-      "published_at": "2026-12-27",
+      "title": "Sokhiev al debutto nel Capodanno di Vienna",
+      "description": "Tugan Sokhiev dirigerà per la prima volta il Concerto di Capodanno dei Wiener Philharmoniker, il primo gennaio nella Sala d’Oro del Musikverein. WRTI presenta il 28 dicembre il programma: valzer e polche degli Strauss, accanto a Čajkovskij e alla compositrice francese Cécile Chaminade.",
+      "source": "WRTI",
+      "url": "https://www.wrti.org/wrti-spotlight/2026-12-28/tugan-sokhiev-leads-the-vienna-philharmonics-new-years-concert",
+      "published_at": "2026-12-28",
       "ambito": "internazionale"
     }
   },
   "meteo": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "localita": "Macerata",
-    "condizioni": "Cielo poco nuvoloso.",
-    "min_c": 4,
-    "max_c": 10,
+    "condizioni": "Cielo poco nuvoloso o velato.",
+    "min_c": 3,
+    "max_c": 11,
     "source": "iLMeteo.it",
     "url": "https://www.ilmeteo.it/meteo/macerata/giornaliero"
   },
   "libro": {
-    "titolo": "Cronache di poveri amanti",
-    "autore": "Vasco Pratolini",
-    "consiglio": "Per ascoltare una strada diventare racconto corale. Nella Firenze degli anni Venti, amori e legami quotidiani incontrano la storia, mostrando quanto le vite comuni possano raccontare un’epoca.",
-    "source": "Rizzoli Libri",
-    "url": "https://www.rizzolilibri.it/libri/cronache-di-poveri-amanti/"
+    "titolo": "Il postino suona sempre due volte",
+    "autore": "James M. Cain",
+    "consiglio": "Un noir breve, teso e senza tregua. Leggilo per scoprire come una passione può cambiare ogni scelta, in una prosa che lascia poco respiro.",
+    "source": "Adelphi",
+    "url": "https://www.adelphi.it/libro/9788845914676"
   },
   "libri_proposti": [
     {
@@ -378,13 +378,18 @@
       "titolo": "Cronache di poveri amanti",
       "autore": "Vasco Pratolini",
       "data": "2026-12-28"
+    },
+    {
+      "titolo": "Il postino suona sempre due volte",
+      "autore": "James M. Cain",
+      "data": "2026-12-29"
     }
   ],
   "viaggio": {
-    "meta": "Sulmona, Abruzzo — Italia",
-    "consiglio": "Passeggia lungo corso Ovidio e osserva il complesso dell’Annunziata, dove architetture di epoche diverse si incontrano. Cerca poi le composizioni di confetti, piccole sculture della tradizione cittadina.",
-    "source": "Italia.it",
-    "url": "https://www.italia.it/it/abruzzo/l-aquila/sulmona"
+    "meta": "Évora, Portogallo",
+    "consiglio": "Esplora il centro tra case bianche e vicoli, poi accosta due epoche visitando il tempio romano e la cattedrale medievale: la storia diventa un percorso da osservare.",
+    "source": "Visit Portugal",
+    "url": "https://www.visitportugal.com/it/destinos/alentejo/73787"
   },
   "viaggi_proposti": [
     {
@@ -642,14 +647,18 @@
     {
       "meta": "Sulmona, Abruzzo — Italia",
       "data": "2026-12-28"
+    },
+    {
+      "meta": "Évora, Portogallo",
+      "data": "2026-12-29"
     }
   ],
   "aforisma": {
-    "testo": "Non sono solo Sogni tutti i Fatti non appena ce li lasciamo alle spalle?",
-    "autore": "Emily Dickinson",
-    "opera": "Frammenti in prosa, PF 22",
+    "testo": "A compiacersi del semplice ci vuole un'anima grande.",
+    "autore": "Arturo Graf",
+    "opera": "Ecce Homo, n. 931",
     "source": "Wikiquote",
-    "url": "https://it.wikiquote.org/wiki/Emily_Dickinson#Frammenti_in_prosa"
+    "url": "https://it.wikiquote.org/wiki/Arturo_Graf#Ecce_Homo"
   },
   "aforismi_proposti": [
     {
@@ -971,17 +980,22 @@
       "testo": "Non sono solo Sogni tutti i Fatti non appena ce li lasciamo alle spalle?",
       "autore": "Emily Dickinson",
       "data": "2026-12-28"
+    },
+    {
+      "testo": "A compiacersi del semplice ci vuole un'anima grande.",
+      "autore": "Arturo Graf",
+      "data": "2026-12-29"
     }
   ],
   "taccuino": {
-    "pensiero": "Osserva un seme prima di piantarlo: quale dettaglio della sua forma racconta il modo in cui potrebbe viaggiare lontano?"
+    "pensiero": "Prima di dire sì a un nuovo impegno, domandati quale spazio richiederà: che cosa desideri proteggere nel tuo tempo?"
   },
   "poesia": {
-    "titolo": "Sera d’ottobre",
+    "titolo": "Galline",
     "autore": "Giovanni Pascoli",
-    "testo": "Lungo la strada vedi su la siepe\nridere a mazzi le vermiglie bacche:\nnei campi arati tornano al presepe\n    tarde le vacche.\n\nVien per la strada un povero che il lento\npasso tra foglie stridule trascina:\nnei campi intuona una fanciulla al vento:\n    Fiore di spina!...",
-    "source": "Wikisource",
-    "url": "https://it.wikisource.org/wiki/Myricae/In_campagna/Sera_d%27ottobre"
+    "testo": "Al cader delle foglie, alla massaia\nnon piange il vecchio cor, come a noi grami:\nche d’arguti galletti ha piena l’aia;\n\ne spessi nella pace del mattino\ndelle utili galline ode i richiami:\nzeppo il granaio; il vin canta nel tino.\n\nCantano a sera intorno a lei stornelli\nle fiorenti ragazze occhi pensosi,\nmentre il granturco sfogliano, e i monelli\nruzzano nei cartocci strepitosi.",
+    "source": "Wikisource — Myricae, edizione 1905",
+    "url": "https://it.wikisource.org/wiki/Myricae/L%27ultima_passeggiata/Galline"
   },
   "poesie_proposte": [
     {
@@ -1133,6 +1147,11 @@
       "titolo": "Sera d’ottobre",
       "autore": "Giovanni Pascoli",
       "data": "2026-12-27"
+    },
+    {
+      "titolo": "Galline",
+      "autore": "Giovanni Pascoli",
+      "data": "2026-12-29"
     }
   ],
   "vignette_proposte": [
@@ -1604,6 +1623,10 @@
     {
       "pensiero": "Osserva un seme prima di piantarlo: quale dettaglio della sua forma racconta il modo in cui potrebbe viaggiare lontano?",
       "data": "2026-12-28"
+    },
+    {
+      "pensiero": "Prima di dire sì a un nuovo impegno, domandati quale spazio richiederà: che cosa desideri proteggere nel tuo tempo?",
+      "data": "2026-12-29"
     }
   ]
 }
